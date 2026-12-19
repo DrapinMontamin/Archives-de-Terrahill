@@ -1,9 +1,11 @@
-html{
+body {
     background-color: rgb(255, 132, 0);
     display: block;
     background-image: url(../image/Taverne.jpg);
     background-attachment: fixed;
     background-size: cover;
+    cursor: url("../image/loupe.cur") 11 9, auto;
+    margin: 0;
 }
 .basaelie {
     display: none !important;
@@ -45,6 +47,7 @@ a { /* a:hover --> Terrahill.js */
     border-radius: 5px;
     box-shadow: 0 0;
     transition: color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: url("../image/loupe.cur") 11 9, auto;
 }
 div {
     margin: 8px;
@@ -88,6 +91,7 @@ div {
     text-decoration: none;
     box-shadow: 0 8px 18px rgb(36, 19, 0);
     transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    cursor: url("../image/loupe.cur") 11 9, auto;
 }
 .menu:hover, .haut:hover {
     background-color: rgb(255, 174, 0) !important;
@@ -103,6 +107,7 @@ div {
     border-radius: 5px;
     border: 2px solid rgb(69, 37, 0);
     box-shadow: 0 8px rgb(69, 37, 0);
+    cursor: url("../image/loupe.cur") 11 9, auto;
     transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 .button:hover, button:hover {
@@ -126,6 +131,7 @@ yann {
    margin: 5px;
    color: white;
    text-decoration: none;
+   cursor: url("../image/loupe.cur") 11 9, auto;
 }
 .comediarr:hover {
    background-color: red;
@@ -137,6 +143,7 @@ yann {
    margin: 5px;
    color: white;
    text-decoration: none;
+   cursor: url("../image/loupe.cur") 11 9, auto;
 }
 .contes:hover {
    background-color: rgba(255, 162, 0, 0.8);
