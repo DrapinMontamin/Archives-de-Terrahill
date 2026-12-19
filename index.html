@@ -1,213 +1,62 @@
 <!DOCTYPE html>
-<html lang="fr" style="display: block;background-image: url(image/Taverne.jpg);background-attachment: fixed;background-size: cover;">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Vous voici dans les Archives officielles de Terrahill, ici se trouvent toutes les informations sur le monde passionant, vaste et regorgeant d'histoires de Terrahill." />
     <meta name="google-site-verification" content="UqeueGMycDBZRxXyDre0UdsPJeUWfz9M4GYl7fmyxbU" />
     <link rel="icon" type="image/png" href="image/Taverne.png">
-    <script src="/recherche.js" defer></script>
+    <!--<script src="/recherche.js" defer></script>-->
+    <link rel="stylesheet" href="css/index.css">
     <title>Archives de Terrahill</title>
     <script src="js/JS.js"></script>
-    <style>
-        main {
-            display: flex;
-            flex-direction: row;
-        }
-        footer {
-            display: flex;
-        }
-        a {
-            color: white;
-        }
-        a:hover {
-            color: rgb(255, 162, 0);
-        }
-        .button {
-            flex: 1;
-            background-color: rgb(108, 58, 0);
-            margin: 25px;
-            color: white;
-            text-decoration: none;
-            text-align: center;
-            border-radius: 5px;
-        }
-        .button:hover {
-            background-color: rgb(255, 162, 0);
-            color: rgb(0, 0, 0);
-        }
-        .button1:hover {
-            background-color: rgb(0, 55, 255) !important;
-            color: white !important;
-        }
-        .patch-notes {
-            width: 350px;
-            min-height: 150px;
-            border-radius: 5px;
-        }
-        .patch-content {
-            max-height: 125px;
-            overflow-y: auto;
-            list-style-position: inside;
-        }
-        .patch-content::-webkit-scrollbar {
-            width: 5px;
-        }
-        .patch-content::-webkit-scrollbar-track {
-            background: transparent;
-        }
-        .patch-content::-webkit-scrollbar-thumb {
-            background: rgb(151, 81, 0);
-            border-radius: 10px;
-        }
-        #secret::placeholder {
-            color: rgb(151, 81, 0);
-        }
-        .description {
-            flex: 1;
-            background-color: rgba(108, 58, 0, 0.5);
-            margin: 25px;
-            color: white;
-            border-radius: 5px;
-            padding: 5px;
-            text-align: justify;
-            text-indent: 40px;
-        }
-        @media (max-width: 600px) {
-            #faq {
-                display: none !important;
-            }
-            main {
-                flex-direction: column;
-            }
-            .button {
-                padding: 20px;
-            }
-            footer {
-                display: none;
-            }
-            .patch-notes {
-                display: none !important;
-            }
-            .static {
-                position: static !important;
-                max-width: 100% !important;
-                text-align: center !important;
-            }
-        }
-    </style>
 </head>
 <body>
-    <header style="text-align: center;background-color: rgb(108, 58, 0);color: white;border-radius: 5px;">
-        <h1><u>Archives publ<a href="html/terrahill-pantheon.html#Khalamite" style="color: white;" id="i">i</a>ques de Terrahill</u></h1>
+    <header>
+        <h1><u>Archives publiques de Terrahill</u></h1>
         <p>D'ici vous pouvez accéder à toutes (ou presque toutes) les informations sur le monde passionant, vaste et regorgeant d'histoires de Terrahill.</p>
     </header>
     <main>
-    <a href="html/terrahill-encyclopedie.html" class="button">L'encyclopédie</a>
-    <a href="html/terrahill-pantheon.html" class="button">Le Panthéon</a>
-    <a href="html/terrahill-histoire.html" class="button">L'Histoire</a>
-    <a href="https://federim.terrahill.fr/" target="_blank" class="button1 button banger" id="saphirs">Le Monde oublié de Fêderim</a>
-    </main>
-    <footer>
-        <div class="description">
-            <p>L'Encyclopédie d'un vaste monde décrit toute l'histoire des lieux, personnages et organisations connus du monde de Terrahill, de l'autre monde et des plans associés.</p>
-        </div>
-        <div class="description">
-            <p>Le Panthéon d'un vaste monde décrit toute l'histoire des dieux connus du monde de Terrahill, de l'autre monde et des plans associés.</p>
-        </div>
-        <div class="description">
-            <p>L'histoire d'un vaste monde décrit toute l'histoire connue du monde de Terrahill, de l'autre monde et des plans associés.</p>
-        </div>
-        <div class="banger description" id="saphirs1">
+        <nav>
+            <a href="html/terrahill-encyclopedie.html">L'encyclopédie</a>
+            <a href="html/terrahill-pantheon.html">Le Panthéon</a>
+            <a href="html/terrahill-histoire.html">L'Histoire</a>
+            <a href="https://federim.terrahill.fr/" target="_blank" id="saphirs">Le Monde oublié de Fêderim</a>
+        </nav>
+        <div>
+            <p>
+                L'Encyclopédie d'un vaste monde décrit toute l'histoire des lieux, personnages et organisations connus du monde de Terrahill, de l'autre monde et des plans associés.
+            </p>
+            <p>
+                Le Panthéon d'un vaste monde décrit toute l'histoire des dieux connus du monde de Terrahill, de l'autre monde et des plans associés.
+            </p>
+            <p>
+                L'histoire d'un vaste monde décrit toute l'histoire connue du monde de Terrahill, de l'autre monde et des plans associés.
+            </p>
             <p>
                 Fêderim est une légende, certains croient en son existence, d'autres non. En général,
                 ceux qui y croient disent que c'est un ancien plan banni, les autres disent que c'est
                 une très lointaine époque, antérieure à la Création.
             </p>
         </div>
+    </main>
+    <footer>
+        <section>
+            <p>Dernière mise à jour : <span id="last-update">Chargement...</span></p>
+            <p>Date actuelle des Archives dans Terrahill : 19 Mars 2026 ap.R.</p>
+        </section>
+        <section>
+            <div>
+                <p>© 2026 Yann Sorel--Pailhes - Terrahill. Tous droits réservés.</p>
+                <p>Réalisé par Yann Sorel--Pailhes avec la participation de Mathéo Gaignard, <br><a href="html/terrahill-personnages.html#Hugo">Hugo Vildey</a>, <a href="html/terrahill-personnages.html#Thomas">Thomas Olivier</a> et Evana Monnier.</p>
+            </div>
+            <div>
+                <p><a href="html/legal.html">Mentions légales</a> et <a href="LICENSE.md">Licence</a></p>
+                <input type="text" id="secret" onkeydown="if (event.key == 'Enter') checkSecret()" placeholder="Archives privées">
+                <button onclick="checkSecret()">Accéder</button>
+            </div>
+        </section>
     </footer>
-    <section style="position: fixed;bottom: 10%;left: 5px;background-color: rgba(108, 58, 0, 0.5);color: white;" class="patch-notes">
-        <h5 style="margin: 5px;"><u>Note de mise à jour :</u></h5>
-        <div class="patch-content">
-        <ul style="margin: 5px;">
-            <li>Mise à Jour complète du site</li>
-            <li>Ajout de nombreuses choses non listés ici, allez visiter les gens.</li>
-            <li><a href="html/terrahill-terraeletiarrk.html">TerraEletiarrk</a> : <ul>
-                <li>Le Royaume d'<a href="html/terrahill-terraeletiarrk.html#Argalonn">Argalonn</a></li>
-                <li>Le Royaume d'<a href="html/terrahill-terraeletiarrk.html#IntraTerra">IntraTerra</a></li>
-                <li>Le Royaume enflammé de <a href="html/terrahill-terraeletiarrk.html#Foeull">Foeull</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-terracaltaadenn.html">TerraCaltaaDènn</a> : <ul>
-                <li>Le Royaume du <a href="html/terrahill-terracaltaadenn.html#Dennlann">Dènnlann</a> : <ul>
-                    <li>La Capitale de <a href="html/terrahill-terracaltaadenn.html#Denneion">Dènneion</a></li>
-                </ul></li>
-                <li>La République Démocratique de <a href="html/terrahill-terracaltaadenn.html#LiKinn">Likinn</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-terraignitiann.html">TerraIgnitiann : </a><ul>
-                <li>L'Ancienne Confédération d'<a href="html/terrahill-terraignitiann.html#CEndon">Endon</a></li>
-                <li>Le Village d'<a href="html/terrahill-terraignitiann.html#Endon">Endon</a></li>
-                <li>La Divinité <a href="html/terrahill-terraignitiann.html#Prosopon">Prosopon</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-exclu.html">Les Exclusivités</a> : <ul>
-                <li><a href="html/terrahill-exclu.html#Masques">Les 13 Masques de Prosopon</a></li>
-                <li>Ecriture des <a href="html/terrahill-exclu.html#Narrak">Narrak</a></li>
-                <li><a href="html/terrahill-exclu.html#Neogene">Neogène</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-pantheon.html">Le Panthéon</a> : <ul>
-                <li>Dieu des Flammes, <a href="html/terrahill-pantheon.html#Faharr">Faharr</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-personnages.html">Les Personnages</a> : <ul>
-                <li>La Famille <a href="html/terrahill-personnages.html#Amanodel">Amanodel</a> : <ul>
-                    <li><a href="html/terrahill-personnages.html#Tharion">Tharion Amanodel</a></li>
-                </ul></li>
-                <li>La Famille <a href="html/terrahill-personnages.html#Segann">Segann</a> : <ul>
-                    <li><a href="html/terrahill-personnages.html#Bedildonn">Bedildonn Segann</a></li>
-                </ul></li>
-                <li>La Famille <a href="html/terrahill-personnages.html#Haut-marchand">Haut-marchand</a> : <ul>
-                    <li><a href="html/terrahill-personnages.html#Harvold">Harvold Haut-marchand</a></li>
-                </ul></li>
-                <li>La Famille <a href="html/terrahill-personnages.html#Galeed">Galeed</a> : <ul>
-                    <li><a href="html/terrahill-personnages.html#Venntur">Venntur Galeed</a></li>
-                </ul></li>
-                <li><a href="html/terrahill-personnages.html#Arkhelion">Arkhélion la Braise</a></li>
-                <li><a href="html/terrahill-personnages.html#D">D (Pseudonyme)</a></li>
-                <li><a href="html/terrahill-personnages.html#Grand_coureur">le Grand Coureur</a></li>
-                <li><a href="html/terrahill-personnages.html#Idoill">Idoill Daarah</a></li>
-            </ul></li>
-            <li><a href="html/terrahill-orga.html">Les Organisations</a> : <ul>
-                <li><a href="html/terrahill-orga.html#Archementaux">Les Archementaux</a></li>
-                <li>Ajout de précisions sur l'ensemble des organisations</li>
-            </ul></li>
-            <li><a href="html/terrahill-saphirs.html">L'Archipel aux Saphirs</a> : <ul>
-                <li>Ajout de précision sur l'ensemble des factions</li>
-            </ul></li>
-            <li>Ecriture en masse ☠️</li>
-            <li>Initialisation d'une nouvelle campagne dans Terrahill sur le plus grand jeu de rôle au monde</li>
-        </ul>
-        </div>
-    </section>
-    <section id="faq" style="position: fixed;bottom: 10%;right: 5px;background-color: rgba(108, 58, 0, 0.5);color: white;max-width: 30%;" class="patch-notes">
-        <h5 style="margin: 5px;"><u>FAQ (Questions : barre de recherche en bas à gauche, réponses à la prochaine mise à jour) :</u></h5>
-        <div class="patch-content">
-            <p>Q1 - Ô Roméo, pourquoi est-tu Roméo ?<br>R1 - Parce que !</p>
-            <p>Q2 - Est-ce que le créateur de ce site est une personne extrêmement charismatique et belle qui plus est ?<br>R2 (D2) - Evidemment !</p>
-            <p>Q3 - Est-ce que je suis le créateur du site et que je réponds à mes propres questions pour tester que ça fonctionne ?<br>R3 - © 2026 Yann Sorel--Pailhes - Terrahill. Tous droits réservés.</p>
-            <p>Q4 - Est-ce que l'inspiration vient instinctivement ou elle demande réfléxion ?<br>R4 - Elle frappe à la porte et celle-ci est toujours ouverte.</p>
-            <p>Q5 - Est-ce que ?<br>R5 - Bonne question. Ma réponse est <a href="html/terrahill-encyclopedie.html#Hugo">Oui</a> !</p>
-            <p>Q6 - Bonjour ?<br>R6 - Bonsoir !<br>Q6.5 - Bonsoir !<br>R6.5 - Au revoir !<br>Q6.75 - Ah...<br>R6.75 - B<br>Q6.875 - Mais non ?<br>R6.875 - Mais si !<br>Q6.916 - Lionel ?<br>R6.916 - Messi !<br>Q6.999 - T'es beau !<br>R6.999 - Merci !</p>
-            <p>Q7 - Qui est <i>⚠️Censuré⚠️</i><!--Terrket--> ?<br>R7 - ⚠️ Contenu non autorisé ⚠️. Eradication confirmée ☠️. Il ne posera plus de questions 😈.</p>
-            <p>(Second degré obligatoire pour survivre à ce site)</p>
-        </div>
-    </section>
-    <section>
-        <p style="position: fixed;bottom: 70px;left: 33.5%;background-color: rgba(108, 58, 0, 0.5);color: white;max-width: 30%;" class="static">Date actuelle des Archives dans Terrahill : 19 Mars 2026 ap.R.</p>
-        <h6 style="background-color: rgb(108, 58, 0);color: white; position: fixed; left: 1px;bottom: 1px;" class="static">Dernière mise à jour : <span id="last-update">Chargement...</span></h6>
-        <h6 style="position: fixed;background-color: rgb(108, 58, 0);bottom: 1px;left: 28%;color: white;text-align: center;" class="static">© 2026 Yann Sorel--Pailhes - Terrahill. Tous droits réservés. <a href="html/legal.html">Mentions légales</a>, <a href="LICENSE.md">Licence</a><br>Réalisé par Yann Sorel--Pailhes avec la participation de Mathéo Gaignard, <a href="html/terrahill-encyclopedie.html#Hugo">Hugo Vildey</a>, <a href="html/terrahill-encyclopedie.html#Thomas">Thomas Olivier</a> et Evana Monnier.</h6>
-        <a href="html/ghdfytie.html" class="no" style="color: rgba(108, 58, 0, 1);text-decoration: none;background-color: white;position: fixed;bottom: 10%;left: 46%; display: None;">Les Secrets</a>
-        <input type="text" id="secret" onkeydown="if (event.key == 'Enter') checkSecret()" placeholder="Archives privées" style="position: fixed;bottom: 1px;border-color: rgb(151, 81, 0);background-color: rgb(108, 58, 0);">
-        <button onclick="checkSecret()" style="position: fixed;bottom: 1px;left: 200px;border-color: rgb(151, 81, 0);background-color: rgb(108, 58, 0);color: white;">Accéder</button>
-    </section>
-    <div style="position: fixed;top: 50%;left: 35%;display: none;" id="i1"><section style="background-color: black;color: green;"><p style="margin: 20px;">Bah alors ?<br>Tu es chelou toi...<br>Arrête de chercher des liens cachés partout stp_</p></section></div>
 </body>
 <script>
     const owner = "DrapinMontamin";
@@ -230,18 +79,5 @@
                     second: "2-digit"
                 });
         });
-    document.getElementById("saphirs").addEventListener("mouseenter", ()=> {
-        document.getElementById("saphirs1").style.background= 'rgba(40, 86, 255, 0.7)';
-    })
-    document.getElementById("saphirs").addEventListener("mouseleave", ()=> {
-        document.getElementById("saphirs1").style.background= 'rgba(108, 58, 0, 0.5)';
-    })
-
-    document.getElementById("i").addEventListener("mouseenter", ()=> {
-        document.getElementById("i1").style.display= "block";
-    })
-    document.getElementById("i").addEventListener("mouseleave", ()=> {
-        document.getElementById("i1").style.display= "none";
-    })
 </script>
 </html>

@@ -1,0 +1,185 @@
+header {
+    background-color: rgb(108, 58, 0);
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px 25px rgb(36, 19, 0);
+    color: white;
+}
+main {
+    background-color: rgba(108, 58, 0, 0.7);
+    margin: 20px;
+    border-radius: 5px;
+    padding: 5px;
+}
+main section {
+    display: flex;
+    flex-direction: row;
+}
+main a {
+    padding: 5px;
+    text-align: center;
+    flex: 1;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(108, 58, 0);
+    margin: 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px rgb(69, 37, 0);
+    transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease, border 0.3s ease, border-radius 0.3s ease;
+}
+main a:hover {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 6px rgb(69, 37, 0);
+    transform: translateY(2px);
+}
+main a:active {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 0 rgb(69, 37, 0);
+    transform: translateY(8px);
+}
+.false, .false:hover, .false:active {
+    background-color: transparent;
+    color: transparent;
+    box-shadow: 0 0;
+    border: transparent;
+    cursor: initial;
+}
+.saphirs:hover {
+    background-color: rgb(0, 55, 255) !important;
+    color: white;
+    box-shadow: 0 6px rgb(0, 0, 83);
+    border-color: rgb(0, 0, 83);
+}
+.saphirs:active {
+    background-color: rgb(0, 55, 255) !important;
+    color: white;
+    box-shadow: 0 0;
+    border-color: rgb(0, 0, 83);
+}
+.exclu:hover {
+    background-color: gold !important;
+    color: rgb(0, 0, 0) !important;
+    box-shadow: 0 6px rgb(172, 124, 1);
+    border-color: rgb(172, 124, 1);
+}
+.exclu:active {
+    background-color: gold !important;
+    color: rgb(0, 0, 0) !important;
+    box-shadow: 0 0;
+    border-color: rgb(172, 124, 1);
+}
+.iles:hover {
+    background-color: lightseagreen !important;
+    color: rgb(0, 0, 0) !important;
+    border-radius: 10px;
+    border-color: lightblue;
+    box-shadow: 0 6px lightblue;
+}
+.iles:active {
+    background-color: lightseagreen !important;
+    color: rgb(0, 0, 0) !important;
+    border-radius: 10px;
+    border-color: lightblue;
+    box-shadow: 0 0;
+}
+.eletiarrk:hover {
+    background-color: black !important;
+    border-color: white !important;
+    color: white !important;
+    box-shadow: 0 6px black;
+}
+.eletiarrk:active {
+    background-color: black !important;
+    border-color: white !important;
+    color: white !important;
+    box-shadow: 0 0;
+}
+.myst:hover {
+    background-color: rgb(65, 0, 65) !important;
+    color: rgb(255, 69, 255) !important;
+    border-color: rgb(255, 69, 255);
+    box-shadow: 0 6px rgb(255, 69, 255);
+}
+.myst:active {
+    background-color: rgb(65, 0, 65) !important;
+    color: rgb(255, 69, 255) !important;
+    box-shadow: 0 0;
+}
+.brasier:hover {
+    background-color: red !important;
+    border-color: orangered !important;
+    color: orange !important;
+    box-shadow: 0 6px orangered;
+}
+.brasier:active {
+    background-color: red !important;
+    border-color: orangered !important;
+    color: orange !important;
+    box-shadow: 0 0;
+}
+.enfers:hover {
+    background-color: black !important;
+    border-color: red !important;
+    color: orangered !important;
+    box-shadow: 0 6px red;
+}
+.enfers:active {
+    background-color: black !important;
+    border-color: red !important;
+    color: orangered !important;
+    box-shadow: 0 0;
+}
+.cristal:hover {
+    background-color: rgb(231, 68, 201) !important;
+    border-color: rgb(144, 41, 144) !important;
+    color: rgb(167, 35, 79) !important;
+    box-shadow: 0 6px rgb(144, 41, 144);
+}
+.cristal:active {
+    background-color: rgb(231, 68, 201) !important;
+    border-color: rgb(144, 41, 144) !important;
+    color: rgb(167, 35, 79) !important;
+    box-shadow: 0 0;
+}
+.menu {
+    position: fixed;
+    bottom: 40px;
+    right: 37px;
+    z-index: 1000;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgb(112, 82, 0);
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgb(36, 19, 0);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.menu:hover {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    transform: scale(1.05);
+}
+.espace {
+    flex: 1;
+}
+.inter {
+    flex: 1;
+    background-color: rgb(255, 162, 0);
+    border-radius: 5px;
+    box-shadow: 0 8px 20px rgb(160, 101, 0);
+    margin: 10px;
+}
+@media (max-width: 600px) {
+    main section {
+        flex-direction: column;
+    }
+    .false {
+        display: none;
+    }
+}

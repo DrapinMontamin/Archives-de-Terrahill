@@ -1,0 +1,129 @@
+html {
+    background-image: url(../image/Taverne.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: rgb(255, 174, 0);
+}
+body {
+    background-color: rgba(140, 75, 0, 0.5);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+header {
+    background-color: rgb(108, 58, 0);
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px 25px rgb(36, 19, 0);
+}
+main {
+    margin: 10px;
+    margin-top: 20px;
+    background-color: rgb(108, 58, 0);
+    border: 2px solid rgb(69, 37, 0);
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 8px 25px rgb(36, 19, 0);
+}
+main nav {
+    display: flex;
+    padding: 10px;
+    text-align: center;
+}
+main nav a {
+    flex: 1;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(108, 58, 0);
+    margin: 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px rgb(69, 37, 0);
+    transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+main nav a:hover, button:hover {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 6px rgb(69, 37, 0);
+    transform: translateY(2px);
+}
+main nav a:active, button:active {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 0 rgb(69, 37, 0);
+    transform: translateY(8px);
+}
+main div {
+    display: flex;
+    margin-top: 20px;
+}
+main div p {
+    flex: 1;
+    margin: 5px;
+    text-indent: 40px;
+    text-align: justify;
+    padding: 5px;
+}
+footer {
+    margin: 10px;
+    margin-top: 20px;
+    background-color: rgb(108, 58, 0);
+    border: 2px solid rgb(69, 37, 0);
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 8px 25px rgb(36, 19, 0);
+}
+footer section {
+    display: flex;
+}
+footer section p {
+    text-align: center;
+    flex: 1;
+    margin: 7px;
+}
+footer section div {
+    flex: 1;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+footer a {
+    color: white;
+    transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    padding: 5px;
+    border-radius: 5px;
+}
+footer a:hover {
+    color: black;
+    background-color: rgb(255, 174, 0);
+    box-shadow: 0 8px 18px rgb(36, 19, 0);
+}
+input {
+    background-color: rgb(108, 58, 0);
+    color: white;
+    border: 2px solid rgb(69, 37, 0);
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 8px 18px rgb(36, 19, 0);
+}
+input::placeholder {
+    color: white;
+}
+button {
+    margin-top: 10px;
+    background-color: rgb(108, 58, 0);
+    color: white;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px rgb(69, 37, 0);
+    padding: 5px;
+    transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+@media (max-width: 600px) {
+    main nav, main div, footer section, footer section div {
+        flex-direction: column;
+    }
+}

@@ -11,32 +11,50 @@ html{
 main {
     display: flex;
 }
-header{
-    text-align: center !important;
-    background-color: rgb(108, 58, 0);
-    border-radius: 5px;
+header {
     color: white;
+    background-color: rgb(108, 58, 0);
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px 25px rgb(36, 19, 0);
 }
 section {
     background-color: rgb(255, 174, 0);
     margin: 40px;
     border-radius: 5px;
     padding: 2px;
+    box-shadow: 0 6px rgb(69, 37, 0);
+    border: 2px solid rgb(69, 37, 0);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+section:hover {
+    transform: scale(1.03);
+    border-color: white;
+    box-shadow: 0 6px white;
 }
 p {
    text-indent: 40px;
    text-align: justify;
 }
-a {
+a { /* a:hover --> Terrahill.js */
     color: black;
+    padding: 3px;
+    border-radius: 5px;
+    box-shadow: 0 0;
+    transition: color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
 div {
     margin: 8px;
 }
 .letter {
     background-color: rgba(202, 108, 0, 0.7);
-    margin-left: 22%;
-    margin-right: 22%;
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 5px;
 }
 .gauche {
     display: block fixed;
@@ -44,6 +62,7 @@ div {
     border-radius: 5px;
     background-color: rgba(202, 108, 0, 0.7);
     margin-right: 10px;
+    border: 2px solid rgb(69, 37, 0);
 }
 .droite {
     display: block;
@@ -52,40 +71,51 @@ div {
     margin-left: 10px;
 }
 .haut {
-    position: fixed;
-    bottom: 10px;      /* distance depuis le haut */
-    right: 20px;    /* ou left: 20px */
-    z-index: 1000;  /* pour rester au-dessus des autres éléments */
-    border-radius: 5px;
-    padding: 1px;
+    bottom: 10px;
+    right: 20px;
 }
 .menu {
+    bottom: 50px;
+    right: 37px;
+}
+.menu, .haut {
     position: fixed;
-    bottom: 40px;      /* distance depuis le haut */
-    right: 37px;    /* ou left: 20px */
-    z-index: 1000;  /* pour rester au-dessus des autres éléments */
+    z-index: 1000;
     border-radius: 5px;
-    padding: 1px;
+    padding: 5px;
+    background-color: rgb(112, 82, 0);
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 8px 18px rgb(36, 19, 0);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
-.haut:hover {
+.menu:hover, .haut:hover {
     background-color: rgb(255, 174, 0) !important;
     color: black !important;
-}
-.menu:hover {
-    background-color: rgb(255, 174, 0) !important;
-    color: black !important;
+    transform: scale(1.05);
 }
 .button {
-   flex: 1;
-   background-color: rgb(108, 58, 0);
-   margin: 5px;
-   border-radius: 5px;
-   color: white;
-   text-decoration: none;
+    flex: 1;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(108, 58, 0);
+    margin: 10px;
+    border-radius: 5px;
+    border: 2px solid rgb(69, 37, 0);
+    box-shadow: 0 8px rgb(69, 37, 0);
+    transition: transform 0.3s ease, color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
 }
-.button:hover {
-   background-color: rgb(255, 162, 0);
-   color: rgb(0, 0, 0);
+.button:hover, button:hover {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 6px rgb(69, 37, 0);
+    transform: translateY(2px);
+}
+.button:active, button:active {
+    background-color: rgb(255, 174, 0);
+    color: black;
+    box-shadow: 0 0 rgb(69, 37, 0);
+    transform: translateY(8px);
 }
 yann {
     display: none;
