@@ -14,10 +14,17 @@
             header {
                 background-color: rgb(65, 0, 65);
                 color: rgb(255, 69, 255);
+                border-color: rgb(255, 69, 255);
             }
             section {
                 color: rgb(255, 69, 255);
                 background-color: rgb(65, 0, 65);
+                box-shadow: 0 8px rgb(71, 0, 71);
+                border: 2px solid rgb(71, 0, 71);
+            }
+            section:hover {
+                box-shadow: 0 8px rgb(255, 69, 255);
+                border: 2px solid rgb(255, 69, 255);
             }
             a {
                 color: rgb(255, 69, 255);
@@ -25,14 +32,24 @@
             a:hover {
                 color: rgb(65, 0, 65);
                 background-color: rgb(255, 69, 255);
+                box-shadow: 0 8px 18px rgb(255, 69, 255);
             }
             .button {
                 background-color: rgb(65, 0, 65);
                 color: rgb(255, 69, 255);
+                box-shadow: 0 8px rgb(255, 69, 255);
+                border-color: rgb(255, 69, 255);
             }
             .button:hover {
-                background-color: rgb(255, 69, 255);
+                background-color: rgb(181, 36, 181);
                 color: rgb(65, 0, 65);
+                box-shadow: 0 6px rgb(255, 69, 255);
+                border-color: rgb(255, 69, 255);
+            }
+            .button:active {
+                background-color: rgb(181, 36, 181);
+                color: rgb(65, 0, 65);
+                box-shadow: 0 0;
             }
             .letter {
                 color: rgb(255, 69, 255);
@@ -42,22 +59,17 @@
             .gauche {
                 color: rgb(255, 69, 255);
                 background-color: rgba(128, 0, 128, 0.7);
+                border-color: rgb(255, 69, 255);
             }
-            .haut {
+            .haut, .menu {
                 color: rgb(255, 69, 255) !important;
-                background-color: rgba(128, 0, 128, 0.7) !important;
+                background-color: rgb(128, 0, 128) !important;
+                box-shadow: 0 8px 18px purple;
             }
-            .menu {
-                color: rgb(255, 69, 255) !important;
-                background-color: rgba(128, 0, 128, 0.7) !important;
-            }
-            .haut:hover {
+            .haut:hover, .menu:hover {
                 background-color: rgb(255, 69, 255) !important;
-                color: rgba(128, 0, 128, 0.7) !important;
-            }
-            .menu:hover {
-                background-color: rgb(255, 69, 255) !important;
-                color: rgba(128, 0, 128, 0.7) !important;
+                color: rgb(128, 0, 128) !important;
+                box-shadow: 0 8px 18px rgb(255, 69, 255);
             }
             .inter {
                 background-color: purple;

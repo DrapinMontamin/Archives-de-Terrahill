@@ -1513,7 +1513,7 @@
         /* ====== LA PAGE QUAND AMAI EST À L'ÉCRAN ====== */
         /* Transition douce */
         section, nav {
-            transition: background-color 0.6s ease;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.6s ease;
         }
 
         body.amai-actif {
@@ -1525,12 +1525,15 @@
         /* Toutes les sections sauf Amai changent de fond */
         body.amai-actif section:not(#Amai) {
             background-color: #137432 !important; /* PLACEHOLDER : ta couleur */
+            border-color: #04140a;
+            box-shadow: 0 8px #04140a;
         }
 
         /* L'index à gauche devient transparent */
         body.amai-actif #index { /* PLACEHOLDER : remplace #index par le vrai sélecteur */
             background: #137432b1 !important;
             background-color: #137432b1 !important;
+            border-color: #04140a;
         }
 
         @keyframes amai-allumage {

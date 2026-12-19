@@ -12,6 +12,7 @@
                 background-image: url(../image/batal1.png);
                 background-attachment: fixed;
                 background-size: cover;
+                cursor: url("../image/loupe.cur") 11 9, auto;
             }
             main {
                 display: flex;
@@ -21,12 +22,22 @@
                 background-color: rgb(0, 55, 255);
                 color: white;
                 border-radius: 5px;
+                padding: 5px;
+                border: 2px solid rgb(0, 30, 138);
             }
             section {
                 background-color: rgba(89, 125, 255, 0.8);
                 margin: 40px;
                 padding: 2px;
                 border-radius: 5px;
+                border: 2px solid rgb(0, 30, 138);
+                box-shadow: 0 8px rgb(0, 30, 138);
+                transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+            }
+            section:hover {
+                border-color: rgb(73, 113, 255);
+                box-shadow: 0 8px rgb(73, 113, 255);
+                transform: scale(1.03);
             }
             p {
                text-indent: 40px;
@@ -34,6 +45,11 @@
             }
             a {
                 color: black;
+                padding: 5px;
+                border-radius: 5px;
+                border: 2px solid transparent;
+                transition: box-shadow 0.3s ease, color 0.3s ease, background-color 0.3s ease, border 0.3s ease;
+                cursor: url("../image/loupe.cur") 11 9, auto;
             }
             div {
                 margin: 8px;
@@ -42,6 +58,8 @@
                 background-color: rgba(40, 86, 255, 0.7);
                 margin-left: 22%;
                 margin-right: 22%;
+                padding: 5px;
+                border: 2px solid rgb(73, 113, 255);
             }
             .gauche {
                 display: block fixed;
@@ -49,6 +67,7 @@
                 background-color: rgba(40, 86, 255, 0.7);
                 margin-right: 10px;
                 border-radius: 5px;
+                border: 2px solid rgb(73, 113, 255);
             }
             .droite {
                 display: block;
@@ -57,37 +76,52 @@
                 margin-left: 10px;
             }
             .haut {
-                position: fixed;
-                bottom: 10px;      /* distance depuis le haut */
-                right: 20px;    /* ou left: 20px */
-                z-index: 1000;  /* pour rester au-dessus des autres éléments */
-                border-radius: 5px;
-                padding: 1px;
+                bottom: 10px;
+                right: 20px;
             }
             .menu {
+                bottom: 50px;
+                right: 37px;
+            }
+            .menu, .haut {
                 position: fixed;
-                bottom: 40px;      /* distance depuis le haut */
-                right: 37px;    /* ou left: 20px */
-                z-index: 1000;  /* pour rester au-dessus des autres éléments */
+                z-index: 1000;
                 border-radius: 5px;
-                padding: 1px;
+                padding: 5px;
+                background-color: blue;
+                color: white;
+                text-decoration: none;
+                box-shadow: 0 8px 18px blue;
+                transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+                cursor: url("../image/loupe.cur") 11 9, auto;
             }
-            .haut:hover {
+            .menu:hover, .haut:hover {
                 background-color: rgb(96, 131, 255) !important;
-            }
-            .menu:hover {
-                background-color: rgb(96, 131, 255) !important;
+                color: black !important;
+                transform: scale(1.05);
             }
             .button {
                flex: 1;
                background-color: rgb(0, 30, 138);
-               margin: 5px;
+               margin: 20px;
+               padding: 5px;
                color: white;
                text-decoration: none;
                border-radius: 5px;
+               cursor: url("../image/loupe.cur") 11 9, auto;
+               border: 2px solid rgb(0, 18, 82);
+               box-shadow: 0 8px rgb(0, 18, 82);
+               transition: box-shadow 0.3s ease, color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
             }
             .button:hover {
-               background-color: rgb(73, 113, 255);
+                background-color: rgb(73, 113, 255);
+                box-shadow: 0 6px rgb(0, 18, 82);
+                transform: translateY(2px);
+            }
+            .button:active {
+                background-color: rgb(73, 113, 255);
+                box-shadow: 0 0;
+                transform: translateY(8px);
             }
             yann {
                 display: none;
@@ -134,12 +168,6 @@
                 <a href="#z">Z</a>
             </p>
         </nav>
-        <main id="voile" style="display: none;">
-            <p style="text-align: center;text-indent: 0px;font-size:50px;background-color: red;margin-left: 445px;margin-right: 445px;color: white;"><!--Contenu toujours lisible dans le code-->Actuellement voilé pour cause d'indexation involontaire</p>
-            <div style="text-align: center;"><input type="Text" id="message" placeholder="Petit mot pour le pauvre développeur" style="min-width: 225px;"></div>
-            <pre style="min-height: 5000px;"></pre>
-            <p style="text-align: center;text-indent: 0px;font-size:50px;background-color: red;margin-left: 445px;margin-right: 445px;color: white;">Sorry Bro</p>
-        </main>
         <main id="contenu" style="display: flex;">
         <nav class="gauche">
             <ul>- Raccourcis :
@@ -1327,11 +1355,15 @@
                 lien.addEventListener("mouseenter", () => {
                 lien.style.backgroundColor = "rgb(0, 30, 138)";
                 lien.style.color = "white";
+                lien.style.borderColor = "rgb(0, 55, 255)";
+                lien.style.boxShadow = "0 8px 18px rgb(0, 30, 138)";
             });
 
                 lien.addEventListener("mouseleave", () => {
                 lien.style.backgroundColor = "";
                 lien.style.color = "black";
+                lien.style.borderColor = "transparent";
+                lien.style.boxShadow = "0 0";
             });
         });
     </script>
